@@ -219,46 +219,25 @@ p,td,th,.meta,.mail,.altcard,.row span{overflow-wrap:anywhere}
 
 <script>
 const P = "https://lh3.googleusercontent.com/place-photos/";
-const IMG = {
-  hotel:"AG9NLjDTj_2d8ol_yCg_LDQZ-UGN0N8RJ8KCjXOVm_vB9NpGZtNQrPd72GzCuB4Ik2C9lk1J3owzSIHydeH-Q5dlxvc4sH2kDCPKkyIdRjklS32l8koLl48e1BkgyBNogJ507QWKDZFeDkJopUl61WQ=s4800-w800-h600",
-  scjavuru:"AG9NLjAs2souho3yC47rX150itOKH1P7SUm-0vV250uVdIrViwtVdsI0S8gCSSoY9BsuZhtFVu7UVZATFf8_LA_0-yqYuCeX2qY04sx9Wk_BMgKuqcrngTCG4_362eIpaMMCA30Q661BNOybv8JIUtw=s4800-w800-h600",
-  spinnato:"AG9NLjA8NzjM5Wv9s_9_ZwG7n5gPSMSGsRsRz5wDf-iRn046zpkOPZnWYOhjK5yKvnBTvsEGNQ2geKiVdPMVyfmKdKHpc4WNv699IKj4-E9uGfaR2Id4oYiAS2YOvJLINTDYkHIYFhGKIbaN4W5q3w=s4800-w800-h600",
-  palco:"AG9NLjAUMQ8ntEAuV-6LjS9JuqJYIqn1pSymfGw9cGjuQT9Kz5qoXr-bfS_adC9Am5lG-n-j0MRY9qJAck_71Jp4dnO0wZ3QIYBMpNVklpQqcFQeR9VBPLlGA44EEQFJeqfUkNx8GmL7zDV8srgOmGV76Y41XQ=s4800-w800-h600",
-  duomo:"AG9NLjAGWpK4d0kkccutEc0sR3YO-zDi3KgKbeBXcn3HCi6L5XbZ2JF8I2z3AO4B6PDi1Zr5wntWxnn8klhufsPLJc5RuvIrJVNohgLkKWnUA2uraZeUbCgcW50L13vdvzdzFxHYYT2n66ggvzk6GQ=s4800-w800-h600",
-  normanni:"AG9NLjCaONTrJdr_qvyR2tFbxHd2Mp-fspfakiE7mLnqFiNjeIV9sdzO-BmNv4os5X5oG3c2QSKs0ZNexQASZd7G29ZaB-PpWjY7z-B30Y83DdkTdRARXeiGqNCN2vL_YnGHq5RycXoB4q7DLedMxA=s4800-w800-h600",
-  ballaro:"AG9NLjCCxdq-wYKxLXYljh3m1981DF6kC0uHO0QeBzjZ9lM107KTmo3MZ0du2eAs8HmUNsaKfNhxKOeoaXvNMdJZ1uecI28SlGlJB_ixeWz5xrG_TK974atZ4ZzYpFb8x_KsDe_MMvPOj8V7CEk4AQ=s4800-w800-h600",
-  canti:"AG9NLjChU6RCY3BpEtOS2HKKJXOrp7FMKhbmsNejYPuU_GD6F6jLt4ySpul6PXSQOBrZ3-vk6e4qbUr2iQdb237_JwT9DTTgDwSf8J56BgOFExp0djxcQDK5CgiHyanra0px5rudQJmF3EhH_rISlLk=s4800-w800-h600",
-  pretoria:"AG9NLjA5tii5Wzk73PpMV3Qh4Ol5IbF5E4wcB2VBceXErOfvCUdZ4UwAac-u0WU3s38PIV1REQ9MESBzsLPQTw5aP0dKx4IIQSsixSu6YhGS0MezRsdy_8Zgx0aqeJosJCsn5wiFJ86wTK5Ry_JNPZ4=s4800-w800-h600",
-  martorana:"AG9NLjC7P-QnLBSe1A9LkvHtPo28il7B85hOb0-Zxz54U4SQUhZoI7_9-BPVxkl-JsFoWsb_-ztc44PXtOQrQqs6XMf4ZIk9vjiIL3MY61KJ1zCK37iZojQieH_LUllBfj_uoDvSOSdeIsGv0bQB-sA=s4800-w800-h600",
-  cataldo:"AG9NLjCP70r71NaEK1aImMqennAoWJ92YUvhth_7fC1OVg9lJdhdr2ivalXGwgvOun0IKOiNzdp9biTkHHq8acSc5IunMxYG60ltVE417PTRd8QrqbBUPzgcVKdOUXcLSoiJE8smEGGxDD1qzennFX_SR6SW0A=s4800-w800-h600",
-  vucciria:"AG9NLjD4cKLJGmbXhND_G2cMUo3Eh4eZjEevwgvQ7xVntmwKes1QuSR0E7AcSgc5c4XQTGcCxOgGAmeHB7E1a2C3sdFOvx5OD6Cfqzqo1VubxZ9w-iOpXN90pRHdYHe8xCa3yxuCYB2hS7BEMaDim3ttOabMLQ=s4800-w800-h600",
-  garibaldi:"AG9NLjAqnotqGuV_Fia32COr3DUdGv1EA4zadAxcASh2Wh_L8UBXjXOCKra7uCeFH_Y36LMjaAXiJSViUcpQtU8gzmbomN9thaElq-anl-rePPCVOiJEyNHZi_Oum4iHu8ivJIoaC1UfUmsT9RalJusRbkta2A=s4800-w800-h600",
-  bottiglieria:"AG9NLjBG5u5gMsn66_6_QTwwdXCiTFO4bzPlphE-NAymL2ibDTT52QS13DHdoXw_Q0CFIni6T_jvZ00ri6uI--wG3dJHSX5W7rsGhPbpks1ZSOY0kTYeb-ofzDTlQiX7aS9NQgVzwFY5hivDFBDr-YZvbjtl=s4800-w800-h600",
-  delmassimo:"AG9NLjDCjV_zHx2TLjsHxmJ4pdH1bbUQJZwTLWitl7zOYqCL-o-edLySYdd4ojGtjaIMOMd3wCiEISnRhMP9n6o_NYpmn_RJpAyRoniEn8pdEj0cT4EoEyEJvc1ohU_TBAzWunjkpD_CEpnQM_HEtg=s4800-w800-h600",
-  politeama:"AG9NLjBml18PqMHZOb7PGt4ZhgYUxoW2r4nkEk2PbdA-VPCseut7dTdH7EiQumCPE6j9JjyQpGVmhCIM512xXXAQdPquww1vcRXVCsGEfkXjl-7SC8U58zKfbU5mTDI1g71W4rbKVHIxmFHY_Rn7Hg=s4800-w800-h600",
-  massimo:"AG9NLjArPjrcPafQIiD821r4DK-RMsvGJwAkVjNbxvocJp2slYO6u2w-ynlTqefeNCl0e8jLkJjoZeFi0qmBFIHuCS8GlIHi-qknOoSw7b7C4TE4jPilXRVuJ85ZbV5bl5dNt6cAPzkAl7CteaJL=s4800-w800-h600",
-  capo:"AG9NLjDG-VWD5qsn8Q70rgKy9-Pd7h22J0-8naQPw22lc187rw5lDr9pSb1ROQTdN613p8xi4FdsK-lFmK3OrlFmtciUyBZTuoh3-iupl7CybJp9AkA9bh-A9XpIgSc9UlQMJXojehvnkVn5M8Dx4QLtpWWO=s4800-w800-h600",
-  immacolata:"AG9NLjCaopdVd7NqcCCOS_7_dv4-k0BviVAf9TFJ8NBB44mUycLKuEm_znopl2Vu5FbNFdZUUhzPEYMGAslxUb2WFnAAo7Lo9XidOVNgtc87IfQmGs7clldjDeldetUnMMLVBo8pzNW1RsM0oT2FrQ=s4800-w800-h600",
-  olivella:"AG9NLjC_CQ7DhxWIBwgWHeMcs9ZndPutHNgU99fDQy6NTZnnOF9YVuaHtt1JvYcT9dRtw15Z84_Dmkx30n5rKTHlr4J-5Iswi59yki-_Ly0yx35ZLxja1neAKY9T-_PquEuHx6e7GOfPTASMgGDaqQ=s4800-w800-h600",
-  salinas:"AG9NLjCQKqZMSM0rgeUwTlTO74Qoc1N5Jl8OZxK-BW6f1x73nR75u32PJQo0cdkQvVXTKXK4F0jw2wwHO2UUdzo8o0LPvbPE0coJRFMMc4lOecPz3nY_7pgQAYCrJMFYGCv8KHmkaS6zqJHZ5JIlIg=s4800-w800-h600",
-  branciforte:"AG9NLjCmfgFq0MlxHF-XWwS68-EAClyP8rf4FYp1nPk8KpnxYWQOPmI-OlGCT6ka34H5YIMLQKExESrGBl7HJTN6udcivxCP6WangGkXp-CtQoAvRtsqm7vn-Y-vJFGKd9MGFGoKSY7KIoHC6PhZ9g0=s4800-w800-h600",
-  catacombe:"AG9NLjDXRwE8lmW8Cp8iXeZE8i_NUV06HKvpjmPOQ_GL-g8LuaaUcyLJrVW8QUuLjiMn3aWB-cObOiWh0cK8Nv-Uy87P-Vt7ggpch1X16ckjuCP8S2X8FKUMRcG0hcxqXWk1Qb6rXgHGV2D0ADES6Q=s4800-w800-h600",
-  ipastari:"AG9NLjDErgRtOnZ2RfZEWphShWk8k_MjFCKXz2ocWwHWnbDJ0rVaQOiAUwPhSQZBH1aPpnCSR2_IPAtGCnaBQu7aIgwBuR3_ihGYcZbIbJafgKzbbPgXmUF4-fmbaKpXxUtEnrEYd3t-gv4Cjn9emR2ZT8FjtQ=s4800-w800-h600",
-  ipastari2:"AG9NLjB9RchlIizfPpodGCIhUC3gvuQRQTBFrNAEr6KlvqBGuod9FaJ8I_s-fRY35bi0AL6ltNJ0-ZiJd6lEDm9uP_V9v0vQlGKJTFcot-4qzV07iVa2XDaCkfoHtXzyFnDrKtgIGdjgCq0Hp17dD7tsLRN8=s4800-w800-h600",
-  ipastari3:"AG9NLjDcSyVX2_FBngJOsdzycK-LcAz8Er3nZSxHmbsQwCbS1W_P2dt9_THNq3iovnoYHSI2OSlQP8W4_fl9ymRdQgrmSsZGO7v7WtyFebixQv-M_hc6XeWDsByalc9-gTprRYNq-s45t2sPY2RDpiAIFl-ziQ=s4800-w800-h600",
-  ipastari4:"AG9NLjB9cijUMHN6SWN67Uvb-jERVbtAU_McUSQynNZyCkyXmtgzEyjRmXKP9F1t2qrXK32AtBz5Fcj8KiTsK9uyDefP4LkdT70WL0RJY2CC-1tf0bpQSZS3uMlCBAy5WBZ9oziPI-ACGvOuRVeP0E-Q0m5ktg=s4800-w800-h600",
-  cascinari:"AG9NLjA2wT07ZceOuOXBggdzCXtwx2fj5B83-X2Hu48g-x5A1CzYIGewwhG2Ryq4kIMZZjAmAufOCvB3e0shvcIbldKpCcPZPvONHHzWzwexrDMiNMqU7LImmxFtZcQ3taMxWL5gvTmHXpuuktQ4u4ybJ2PZfQ=s4800-w800-h600"
-};
+const IMG = {}; // las URLs de Google Place Photos caducan: se retiraron el 1/12
 const map = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q + ", Palermo");
 /* Ruta andando desde la ubicación actual. Sin 'origin', Google usa dónde estés. */
 const ruta = q => "https://www.google.com/maps/dir/?api=1&destination=" +
   encodeURIComponent(q + ", Palermo, Italia") + "&travelmode=walking";
 
+function imgFail(el){
+  const m = el.closest('.media'), g = el.closest('.gal');
+  el.remove();
+  if (g && !g.querySelector('img')) g.remove();
+  if (m && !m.querySelector('img')) m.remove();
+}
+window.imgFail = imgFail;
+
 function stop(o){
   const acts = (o.acts||[]).map(a =>
     `<a href="${a.href}" ${a.href.startsWith('http')?'target="_blank" rel="noopener"':''} class="${a.solid?'solid':''}">${a.label}</a>`).join('');
   return `<article class="stop">
-    ${(o.img||o.gal)?`<div class="media">${o.img?`<img loading="lazy" src="${IMG[o.img].startsWith('http')?IMG[o.img]:P+IMG[o.img]}" alt="${o.h}" onerror="this.style.display='none'">`:''}${o.gal?`<div class="gal">${o.gal.map(g=>`<img loading="lazy" src="${P+IMG[g]}" alt="${o.h}" onerror="this.style.display='none'">`).join('')}</div>`:''}</div>`:''}
+    ${(o.img||o.gal)?`<div class="media">${o.img?`<img loading="lazy" src="${IMG[o.img].startsWith('http')?IMG[o.img]:P+IMG[o.img]}" alt="${o.h}" onerror="imgFail(this)">`:''}${o.gal?`<div class="gal">${o.gal.map(g=>`<img loading="lazy" src="${P+IMG[g]}" alt="${o.h}" onerror="imgFail(this)">`).join('')}</div>`:''}</div>`:''}
     <div class="in">
       ${o.time?`<div class="time t-${o.c}">${o.time}</div>`:''}${o.chip?`<span class="chip ${o.chipClass||''}">${o.chip}</span>`:''}
       <h3>${o.h}</h3>
@@ -277,7 +256,7 @@ H += `<section class="day" id="jue">
 <div class="dayhead thu"><div class="n">10</div><div><h2>Jueves · Llegada</h2>
 <p>Aterrizamos a las 21:05 · en el hotel sobre las 22:30 · en la calle a las 22:45</p></div></div>`;
 
-H += stop({time:"21:05",c:"thu",img:"hotel",chip:"Reservado",h:"Del aeropuerto al hotel",
+H += stop({time:"21:05",c:"thu",chip:"Reservado",h:"Del aeropuerto al hotel",
   p:["Punta Raisi está a 35 km. Contando desembarque y maletas, salimos sobre las 21:40 y llegamos hacia las 22:30.",
      "<b>Ya está cerrado.</b> Raúl lo ha reservado a través de Booking, aprovechando el descuento por tener el hotel reservado con ellos. Es un <b>minibús de 16 plazas</b>, el mismo vehículo para la ida y para la vuelta."],
   meta:`<b>Ida, aeropuerto → hotel:</b> 196 € entre 11 → <b>18 € por persona</b><br>
@@ -289,7 +268,7 @@ H += stop({time:"21:05",c:"thu",img:"hotel",chip:"Reservado",h:"Del aeropuerto a
 H += `<h4 style="font-family:Georgia,serif;font-size:19px;margin:22px 0 14px">La primera noche, dos opciones. Lo decidimos en el avión.</h4>
 <div class="opts"><div>`;
 
-H += stop({c:"thu",img:"scjavuru",h:"Scjavúru",
+H += stop({c:"thu",h:"Scjavúru",
   p:[`<span class="badge b-gold">OPCIÓN A · PICADA Y LUEGO COPA</span><br>Si llegamos con hambre. Cenamos algo informal para compartir y la copa la tenemos a treinta metros.`,
      "Es el único de la zona con la cocina abierta hasta medianoche; los demás cierran a las 23:00-23:30. Y la carta lleva foto de cada plato, que con once personas y cero italiano ahorra veinte minutos.",
      "Para compartir: bruschette, tabla de embutidos, mejillones, almejas y pizzas."],
@@ -299,7 +278,7 @@ H += stop({c:"thu",img:"scjavuru",h:"Scjavúru",
 
 H += `</div><div>`;
 
-H += stop({c:"thu",img:"spinnato",h:"Antico Caffè Spinnato",
+H += stop({c:"thu",h:"Antico Caffè Spinnato",
   p:[`<span class="badge b-ink">OPCIÓN B · DIRECTAMENTE LA COPA</span><br>Si llegamos cenados o sin ganas de sentarnos. Es lo más probable si el vuelo se retrasa.`,
      "Café histórico de 1860 en la calle peatonal de detrás del hotel, con las luces de Navidad puestas. Terraza grande y sin reserva, que es lo que necesitamos llegando once de improviso."],
   meta:"Via Principe di Belmonte, 107 · 3 min del hotel · abierto <b>hasta la 1:00</b> · ★ 3,8 (4.766) · copa 8-12 €",
@@ -320,7 +299,7 @@ H += `<div class="sub"><h4>Si Scjavúru está lleno, a cinco minutos</h4>
 <div class="mini"><a href="${ruta('Night and Day Ganci Via Cala')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390916119771">Llamar</a><a href="${map('Night and Day Ganci Via Cala')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 </div>`;
 
-H += stop({c:"thu",img:"palco",h:"¿Coctelería de verdad?",
+H += stop({c:"thu",h:"¿Coctelería de verdad?",
   p:["Palco – Unexpected Cocktails es lo mejor de Palermo en su categoría, pero es local pequeño y con once puede ser justo."],
   meta:"Piazzale Ungheria, 9 · 8 min andando · jueves hasta la 1:00 · ★ 4,9 (292) · cóctel 10-14 €",
   acts:[{label:"\u25B6 Ruta",href:ruta("Palco Unexpected Cocktails"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Palco Unexpected Cocktails"),solid:true},
@@ -332,20 +311,20 @@ H += `<section class="day" id="vie">
 <div class="dayhead fri"><div class="n">11</div><div><h2>Viernes</h2>
 <p>Desayunamos en el hotel y salimos a las 09:00 · 6-7 km en total, sin cuestas</p></div></div>`;
 
-H += stop({time:"09:15",c:"fri",img:"duomo",h:"Catedral de Palermo",
+H += stop({time:"09:15",c:"fri",h:"Catedral de Palermo",
   p:["Bajamos por Via Maqueda y pasamos por delante del Teatro Massimo, que lo visitamos el sábado. La catedral por dentro es gratis, pero lo que merece pagar son <b>los tejados</b>: se sube por una escalera estrecha y se recorre la parte alta con toda la ciudad a los pies."],
   meta:"Via Vittorio Emanuele, 490 · 7:00-19:00 · ★ 4,7 (51.577) · 45-60 min<br><b>Nave gratis</b> · Tejados <b>7 €</b> · Combinada con cripta, tesoro y tumbas reales <b>~15 €</b> · descuento desde 65 años",
   acts:[{label:"\u25B6 Ruta",href:ruta("Cattedrale di Palermo"),solid:true},{label:"Entradas y horarios",href:"https://www.cattedrale.palermo.it/",solid:true},
         {label:"Mapa",href:map("Cattedrale di Palermo")},{label:"Llamar",href:"tel:+39091334373"}]});
 
-H += stop({time:"10:40",c:"fri",img:"normanni",h:"Palazzo dei Normanni y Cappella Palatina",
+H += stop({time:"10:40",c:"fri",h:"Palazzo dei Normanni y Cappella Palatina",
   p:["Una capilla normanda con mosaicos bizantinos sobre fondo de oro y techo de mocárabes árabes. Tres culturas metidas en veinte metros cuadrados."],
   meta:"Piazza del Parlamento, 1 · 8:30-16:30, último acceso 15:45 · ★ 4,7 (12.299) · 75-90 min · <b>~19-20 €</b> de viernes a lunes, con Apartamentos Reales",
   warn:"<b>Dos cosas.</b> Compramos las entradas online con antelación: las colas son largas y siendo once la espera se multiplica. Y los Apartamentos Reales solo abren de viernes a lunes, así que caemos justo en el día bueno. Hay reseñas recientes que mencionan obras de restauración que tapan parte de los mosaicos y no lo avisan al comprar.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Palazzo dei Normanni"),solid:true},{label:"Comprar entradas",href:"https://www.federicosecondo.org/",solid:true},
         {label:"Mapa",href:map("Palazzo dei Normanni")}]});
 
-H += stop({time:"12:30",c:"fri",img:"ballaro",h:"Mercato Ballarò, de paseo",
+H += stop({time:"12:30",c:"fri",h:"Mercato Ballarò, de paseo",
   p:["El mercado más grande y caótico de Palermo, en pleno barrio de Albergheria. Lo recorremos, lo vemos y lo olemos, pero <b>aquí no nos sentamos a comer</b>: la hija de Sergio, que vive en Palermo, lo desaconseja, y las reseñas le dan la razón.",
      "Media hora de paseo y seguimos subiendo. Si alguien no aguanta hasta la pizzería, un bocado de pie en un puesto con el precio a la vista no tiene ningún riesgo."],
   warn:"<b>El problema de Ballarò no es la comida, son las mesas.</b> Hay reseñas de facturas de 75 € por diez ostras, dos platos de sardinas y un calamar, y de 30-50 € por cuatro platitos. Si alguien pica algo, que pregunte el precio ANTES de pedir y que sea en un puesto, no sentado. Y efectivo: casi nadie acepta tarjeta.",
@@ -359,22 +338,22 @@ H += stop({time:"13:05",c:"fri",h:"Casa Professa · el barroco más bestia",
   note:"Es la recomendación de visita de la hija de Sergio, y cae de camino: <b>a 5 minutos de Ballarò y a 4 de los Quattro Canti</b>, justo en la línea que subimos.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa del Gesu Casa Professa Palermo"),solid:true},{label:"Ver en el mapa",href:map("Chiesa del Gesu Casa Professa Palermo"),solid:true}]});
 
-H += stop({time:"13:40",c:"fri",img:"canti",h:"El corazón barroco",
+H += stop({time:"13:40",c:"fri",h:"El corazón barroco",
   p:["Desde Casa Professa subimos al cruce que parte Palermo en cuatro. Las cuatro paradas están en <b>un radio de 150 metros</b>: es media hora larga en la que vemos el centro monumental casi sin andar, y no cuesta prácticamente nada."],
   meta:`<b>Quattro Canti</b> — el cruce barroco de Via Maqueda con Via Vittorio Emanuele: cuatro fachadas curvas idénticas con fuentes, reyes y las patronas de la ciudad. Lo llaman "el teatro del sol" porque la luz va iluminando una esquina distinta a lo largo del día. <b>Gratis</b>`,
   acts:[{label:"\u25B6 Ruta",href:ruta("Quattro Canti"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Quattro Canti"),solid:true}]});
 
-H += stop({c:"fri",img:"pretoria",h:"Fontana Pretoria",
+H += stop({c:"fri",h:"Fontana Pretoria",
   p:['A cincuenta metros de los Quattro Canti. La "fuente de la vergüenza", con dioses y ninfas desnudos que escandalizaron a las monjas del convento de enfrente.'],
   meta:"Piazza Pretoria · abierta siempre · ★ 4,6 (8.012) · <b>gratis desde fuera</b>",
   acts:[{label:"\u25B6 Ruta",href:ruta("Fontana Pretoria"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Fontana Pretoria"),solid:true}]});
 
-H += stop({c:"fri",img:"martorana",h:"La Martorana",
+H += stop({c:"fri",h:"La Martorana",
   p:["Piazza Bellini. Siglo XII, mosaicos bizantinos de oro. Pequeña pero impresionante."],
   meta:"Piazza Bellini, 3 · 10:00-18:30 · ★ 4,7 (5.507) · <b>2,50 €</b>",
   acts:[{label:"\u25B6 Ruta",href:ruta("La Martorana Piazza Bellini"),solid:true},{label:"Ver en el mapa",solid:false,href:map("La Martorana Piazza Bellini"),solid:true}]});
 
-H += stop({c:"fri",img:"cataldo",h:"San Cataldo",
+H += stop({c:"fri",h:"San Cataldo",
   p:["Justo al lado. Las tres cúpulas rojas árabo-normandas que salen en todas las fotos de Palermo. Por dentro es austera, sin decoración."],
   meta:"Piazza Bellini, 1 · 10:00-18:00 · ★ 4,4 (1.901) · <b>2,50 €</b>",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa di San Cataldo Palermo"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Chiesa di San Cataldo Palermo"),solid:true}]});
@@ -400,12 +379,12 @@ H += `<div class="sub"><h4>14:30 · El paseo de las pizzerías, subiendo Via Maq
 <div class="mini"><a href="${ruta('Farinelli Via Maqueda 425 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390917931393">Llamar</a><a href="${map('Farinelli Via Maqueda 425 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 </div>`;
 
-H += stop({time:"15:50",c:"fri",img:"vucciria",h:"Vucciria y La Kalsa",
+H += stop({time:"15:50",c:"fri",h:"Vucciria y La Kalsa",
   p:["Bajamos al mercado viejo de la <b>Vucciria</b> y, si queda luz, damos una vuelta por el barrio de <b>La Kalsa</b>: Piazza Marina con los ficus gigantes del Giardino Garibaldi y la iglesia sin techo de Santa Maria dello Spasimo."],
   meta:"Piazza Caracciolo · ★ 4,2 (2.183) · gratis",
   acts:[{label:"\u25B6 Ruta",href:ruta("La Vucciria mercato"),solid:true},{label:"Vucciria",href:map("La Vucciria mercato"),solid:true},{label:"Giardino Garibaldi",href:map("Giardino Garibaldi Piazza Marina")}]});
 
-H += stop({time:"18:45",c:"fri",img:"bottiglieria",h:"Cervecita previa · Beer & Co",
+H += stop({time:"18:45",c:"fri",h:"Cervecita previa · Beer & Co",
   p:["Via Maqueda, 257. Grande, a pie de calle y con terraza, que es lo que necesitamos siendo once de pie. Spritz y cervezas a buen precio, y pinsa y bruschette para picar si alguien va justo hasta la cena.",
      "<b>Y sobre todo, está al lado del restaurante:</b> acabas la cerveza, cruzas y te sientas a cenar."],
   meta:"Via Maqueda, 257 · abierto 11:00-00:00 · ★ 4,4 (390) · cerveza o spritz 4-7 €, pinsa para compartir 8-12 €<br><b>240 metros de I Pastari, 3 minutos andando.</b> Desde la Vucciria, donde estaremos por la tarde, son 700 m y 9 minutos.",
@@ -414,7 +393,7 @@ H += stop({time:"18:45",c:"fri",img:"bottiglieria",h:"Cervecita previa · Beer &
         {label:"Llamar",href:"tel:+390917288556"},
         {label:"High Hops",href:map("High Hops Via Giuseppe Patania")}]});
 
-H += stop({time:"20:30",c:"fri",img:"ipastari",gal:["ipastari2","ipastari3","ipastari4"],chip:"Reservado",h:"La cena de los once · I Pastari",
+H += stop({time:"20:30",c:"fri",chip:"Reservado",h:"La cena de los once · I Pastari",
   p:["<b>Confirmado por Simone Domino, fundador del restaurante:</b> mesa para 11 personas el viernes 11 a las 20:30. <b>No piden señal</b>, pero sí que avisemos cuanto antes si cambia el número de comensales.",
      "Pasta fresca hecha a mano y pizza, con la cocina a la vista, en Via Roma. La carta es corta, que en un restaurante suele ser buena señal. Los camareros se manejan bien en inglés y <b>el menú lleva foto de cada plato</b>, así que pedir no tiene misterio."],
   meta:`<b>Cada uno pide lo que le apetezca.</b> Hay dos formas y se pueden mezclar en la misma mesa:<br><br>
@@ -474,24 +453,24 @@ H += `<section class="day" id="sab">
 <div class="dayhead sat"><div class="n">12</div><div><h2>Sábado · Zona norte</h2>
 <p>La mitad del centro que no pisamos el viernes · todo en un radio de un kilómetro del hotel</p></div></div>`;
 
-H += stop({time:"09:00",c:"sat",img:"politeama",h:"Teatro Politeama Garibaldi",
+H += stop({time:"09:00",c:"sat",h:"Teatro Politeama Garibaldi",
   p:["Solo por fuera. La cuadriga de bronce del tejado y la fachada neoclásica con arco de triunfo. Diez minutos de fotos y seguimos."],
   meta:"Piazza Ruggero Settimo · 4 min andando · <b>gratis</b> · ★ 4,6 (12.825)",
   acts:[{label:"\u25B6 Ruta",href:ruta("Teatro Politeama Garibaldi"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Teatro Politeama Garibaldi"),solid:true}]});
 
-H += stop({time:"09:30",c:"sat",img:"massimo",h:"Teatro Massimo — visita guiada",
+H += stop({time:"09:30",c:"sat",h:"Teatro Massimo — visita guiada",
   p:["El teatro de ópera más grande de Italia y el tercero de Europa. Se ve la sala, los palcos, el palco real y la sala del eco. Aquí se rodó la escena final de <i>El Padrino III</i>, así que las escaleras de la entrada son parada obligatoria."],
   meta:"Piazza Verdi · visitas 9:30-15:30 todos los días · ★ 4,7 (56.778) · <b>~14 €</b> · 30-40 min",
   warn:"<b>Reservo online.</b> Sin entrada podemos quedarnos fuera y no hay margen para esperar.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Teatro Massimo"),solid:true},{label:"Comprar entradas",href:"https://www.teatromassimo.it/",solid:true},
         {label:"Mapa",href:map("Teatro Massimo")},{label:"Llamar",href:"tel:+390916053580"}]});
 
-H += stop({time:"10:30",c:"sat",img:"capo",h:"Mercato del Capo",
+H += stop({time:"10:30",c:"sat",h:"Mercato del Capo",
   p:["El mercado hermano de Ballarò, pero <b>bastante menos caótico</b>: sigue siendo auténtico, con los vendedores cantando los precios, pero se pasea mucho mejor. El sábado por la mañana está en su mejor momento."],
   meta:"V. Mura di Porta Carini · 7 min desde el teatro · <b>gratis</b> · ★ 4,4 (984)",
   acts:[{label:"\u25B6 Ruta",href:ruta("Mercato del Capo"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Mercato del Capo"),solid:true}]});
 
-H += stop({time:"11:15",c:"sat",img:"immacolata",h:"Chiesa dell'Immacolata Concezione al Capo",
+H += stop({time:"11:15",c:"sat",h:"Chiesa dell'Immacolata Concezione al Capo",
   p:["Mi apuesta personal del viaje. Por fuera no es nada y se pasa de largo sin verla, escondida entre los puestos de verdura. Por dentro está <b>enteramente revestida de mármoles policromados</b>, tardaron 140 años en terminarla, y casi ningún turista entra."],
   meta:"Via Porta Carini, 38, dentro del mercado · sábado <b>10:00-13:00</b> · <b>2,50 €</b> · ★ 4,7 (650)",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa Immacolata Concezione al Capo"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Chiesa Immacolata Concezione al Capo"),solid:true}]});
@@ -508,22 +487,22 @@ H += `<div class="sub"><h4>12:00 · Comida en el mercado</h4>
 <p class="meta" style="margin-top:10px">Casi todas las trattorias de Palermo cierran cocina a las 15:00 clavadas. Las dos primeras no, por eso las pongo.</p>
 </div>`;
 
-H += stop({time:"12:45",c:"sat",img:"olivella",h:"Chiesa di Sant'Ignazio all'Olivella",
+H += stop({time:"12:45",c:"sat",h:"Chiesa di Sant'Ignazio all'Olivella",
   p:["A 12 minutos andando del Capo y a tres del Teatro Massimo. Por fuera es sobria y por dentro es una barbaridad de mármoles de colores."],
   meta:"Piazza Olivella · ★ 4,6 (1.016) · <b>gratis</b>",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa di Sant'Ignazio all'Olivella"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Chiesa di Sant'Ignazio all'Olivella"),solid:true}]});
 
-H += stop({c:"sat",img:"salinas",h:"Museo Archeologico Salinas",
+H += stop({c:"sat",h:"Museo Archeologico Salinas",
   p:["En la misma plaza. Las metopas de los templos de Selinunte. Todo en una planta, se ve en 45 minutos sin agobio."],
   meta:"Piazza Olivella, 1 · sábado 9:00-19:00 · ★ 4,5 (3.811) · <b>6-8 €</b>, menores de 25: 4 €",
   acts:[{label:"\u25B6 Ruta",href:ruta("Museo Archeologico Salinas"),solid:true},{label:"Llamar",href:"tel:+390916116807",solid:true},{label:"Enlace",href:"https://www.regione.sicilia.it/beni-culturali/museosalinas/"},{label:"Mapa",href:map("Museo Archeologico Salinas")}]});
 
-H += stop({c:"sat",img:"catacombe",h:"Catacumbas de los Capuchinos",
+H += stop({c:"sat",h:"Catacumbas de los Capuchinos",
   p:["Plan de tarde para quien siga en Palermo. Ocho mil cuerpos momificados, vestidos y colgados de las paredes. Impresiona de verdad. Prohibido hacer fotos."],
   meta:"Piazza Cappuccini, 1 · 9:00-17:10 · ★ 4,3 (16.239) · <b>5 €</b> · taxi de 10 min desde el centro",
   acts:[{label:"\u25B6 Ruta",href:ruta("Catacombe dei Cappuccini"),solid:true},{label:"Llamar",href:"tel:+390916527389",solid:true},{label:"Enlace",href:"https://www.catacombepalermo.it/"},{label:"Mapa",href:map("Catacombe dei Cappuccini")}]});
 
-H += stop({c:"sat",img:"branciforte",h:"Palazzo Branciforte",
+H += stop({c:"sat",h:"Palazzo Branciforte",
   p:["El otro plan de tarde. Palacio restaurado por Gae Aulenti, con colección de <i>pupi</i> sicilianos, monedas y una biblioteca preciosa. A 5 min de Piazza Olivella."],
   meta:"Largo Gae Aulenti, 2 · sábado 10:00-18:00 · ★ 4,5 (866)",
   acts:[{label:"\u25B6 Ruta",href:ruta("Palazzo Branciforte"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Palazzo Branciforte"),solid:true},{label:"Web",href:"http://www.palazzobranciforte.it/"}]});
@@ -537,14 +516,14 @@ H += stop({time:"20:30",c:"sat",chip:"Reservado",h:"Cena del sábado · Osteria 
   acts:[{label:"\u25B6 Ruta",href:ruta("Osteria Nonna Dora Piazza Colonna Palermo"),solid:true},{label:"WhatsApp",href:"https://wa.me/393923464431",solid:true},
         {label:"Llamar",href:"tel:+390916111355"},{label:"Mapa",href:map("Osteria Nonna Dora Piazza Colonna Palermo")}]});
 
-H += stop({c:"sat",img:"cascinari",h:"Ai Cascinari · el plan B que se queda libre",
+H += stop({c:"sat",h:"Ai Cascinari · el plan B que se queda libre",
   p:["La que teníamos antes, y sigue mereciendo la pena si alguien quiere repetir zona o si surge algo. Trattoria familiar de barrio: calamar relleno, atún con menta y queso, pasta con sardinas, alcachofas, cassata al horno."],
   meta:"Via d'Ossuna, 43/45 · sábado 12:30-14:30 y 19:30-22:00 · ★ 4,6 (2.573) · <b>25-30 € por persona</b> · 20 min andando o taxi de 8-10 €",
   note:"<b>Y una tercera:</b> Il Vizietto, Via Argenteria 30, ★ 4,6 (551), 20-28 €. Carta manuscrita, pescado del día y limoncello de la casa al final.<div class='mini'><a href='tel:+393383645709'>Llamar</a><a href='"+map("Il Vizietto Via Argenteria")+"' target='_blank' rel='noopener' class='solid'>Enlace</a></div>",
   acts:[{label:"\u25B6 Ruta",href:ruta("Trattoria Ai Cascinari"),solid:true},{label:"Llamar",href:"tel:+390916519804"},
         {label:"Mapa",href:map("Trattoria Ai Cascinari")},{label:"cascinari.com",href:"https://www.cascinari.com/"}]});
 
-H += stop({c:"sat",img:"delmassimo",h:"Trattoria Del Massimo",
+H += stop({c:"sat",h:"Trattoria Del Massimo",
   p:["Trattoria siciliana clásica detrás del Teatro Massimo, a 10 min del hotel. Su baza es que <b>tiene sala de banquetes además del comedor</b>, así que once personas no son problema.",
      "Gestión familiar desde 2015, cocina siciliana de verdad: sarde a beccafico, pasta con le sarde, anelletti al forno, busiate, frittura de calamares, caponata y cassata."],
   meta:"Piazza Giuseppe Verdi, 25/26 · 12:00-15:30 y 18:30-23:00 · ★ 4,4 (2.122)<br><b>25-30 € por persona</b> · vino de la casa ~11 €/litro · 275-330 € los once<br>El correo de reserva está en la sección de la cena del viernes, listo para copiar en tres idiomas.",
