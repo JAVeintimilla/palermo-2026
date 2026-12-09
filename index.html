@@ -325,7 +325,7 @@ H += stop({time:"11:30",c:"fri",chip:"Entrada comprada",h:"Palazzo dei Normanni 
   acts:[{label:"\u25B6 Ruta",href:ruta("Palazzo dei Normanni"),solid:true},{label:"federicosecondo.org",href:"https://www.federicosecondo.org/"},
         {label:"Mapa",href:map("Palazzo dei Normanni")}]});
 
-H += stop({time:"13:30",c:"fri",h:"Mercato Ballarò, de paseo",
+H += stop({time:"13:30",c:"fri",h:"Mercato Ballarò, de paseo · 20 min",
   p:["El mercado más grande y caótico de Palermo, en pleno barrio de Albergheria. Lo recorremos, lo vemos y lo olemos, pero <b>aquí no nos sentamos a comer</b>: la hija de Sergio, que vive en Palermo, lo desaconseja, y las reseñas le dan la razón.",
      "Media hora de paseo y seguimos subiendo. Si alguien no aguanta hasta la pizzería, un bocado de pie en un puesto con el precio a la vista no tiene ningún riesgo."],
   warn:"<b>El problema de Ballarò no es la comida, son las mesas.</b> Hay reseñas de facturas de 75 € por diez ostras, dos platos de sardinas y un calamar, y de 30-50 € por cuatro platitos. Si alguien pica algo, que pregunte el precio ANTES de pedir y que sea en un puesto, no sentado. Y efectivo: casi nadie acepta tarjeta.",
@@ -339,8 +339,8 @@ H += stop({time:"14:00",c:"fri",h:"Casa Professa · el barroco más bestia",
   note:"Es la recomendación de visita de la hija de Sergio, y cae de camino: <b>a 5 minutos de Ballarò y a 4 de los Quattro Canti</b>, justo en la línea que subimos.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa del Gesu Casa Professa Palermo"),solid:true},{label:"Ver en el mapa",href:map("Chiesa del Gesu Casa Professa Palermo"),solid:true}]});
 
-H += stop({time:"14:35",c:"fri",h:"El corazón barroco",
-  p:["Desde Casa Professa subimos al cruce que parte Palermo en cuatro. Las cuatro paradas están en <b>un radio de 150 metros</b>: es media hora larga en la que vemos el centro monumental casi sin andar, y no cuesta prácticamente nada."],
+H += stop({time:"14:30",c:"fri",h:"El corazón barroco",
+  p:["Desde Casa Professa subimos al cruce que parte Palermo en cuatro. Las cuatro paradas están en <b>un radio de 150 metros</b>: son veinticinco minutos en los que vemos el centro monumental casi sin andar, y no cuesta prácticamente nada."],
   meta:`<b>Quattro Canti</b> — el cruce barroco de Via Maqueda con Via Vittorio Emanuele: cuatro fachadas curvas idénticas con fuentes, reyes y las patronas de la ciudad. Lo llaman "el teatro del sol" porque la luz va iluminando una esquina distinta a lo largo del día. <b>Gratis</b>`,
   acts:[{label:"\u25B6 Ruta",href:ruta("Quattro Canti"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Quattro Canti"),solid:true}]});
 
@@ -351,20 +351,22 @@ H += stop({c:"fri",h:"Fontana Pretoria",
 
 H += stop({c:"fri",h:"La Martorana",
   p:["Piazza Bellini. Siglo XII, mosaicos bizantinos de oro. Pequeña pero impresionante."],
-  meta:"Piazza Bellini, 3 · 10:00-18:30 · ★ 4,7 (5.507) · <b>2,50 €</b>",
+  meta:"Piazza Bellini, 3 · 10:00-18:30 · ★ 4,7 (5.727) · <b>2,50 €</b> — <b>la única de las dos en la que entramos</b>",
   acts:[{label:"\u25B6 Ruta",href:ruta("La Martorana Piazza Bellini"),solid:true},{label:"Ver en el mapa",solid:false,href:map("La Martorana Piazza Bellini"),solid:true}]});
 
-H += stop({c:"fri",h:"San Cataldo",
-  p:["Justo al lado. Las tres cúpulas rojas árabo-normandas que salen en todas las fotos de Palermo. Por dentro es austera, sin decoración."],
-  meta:"Piazza Bellini, 1 · 10:00-18:00 · ★ 4,4 (1.901) · <b>2,50 €</b>",
+H += stop({c:"fri",h:"San Cataldo · solo por fuera",
+  p:["Justo al lado. Las tres cúpulas rojas árabo-normandas que salen en todas las fotos de Palermo. <b>No entramos:</b> por dentro es austera y sin decoración, y lo que merece la pena — las cúpulas — se ve desde la plaza."],
+  meta:"Piazza Bellini, 1 · ★ 4,4 (1.956) · <b>gratis desde fuera</b> (entrar son 2,50 € y diez minutos)",
+  note:"<b>Este es el recorte que nos permite comer a las 15:00.</b> Quien se quede con ganas puede volver: cierra a las 18:00 y está a 200 metros de donde comemos.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa di San Cataldo Palermo"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Chiesa di San Cataldo Palermo"),solid:true}]});
 
 
-H += `<div class="sub"><h4>15:15 · El paseo de las pizzerías, subiendo Via Maqueda</h4>
-<p class="meta" style="margin:0 0 12px">Desde los Quattro Canti subimos por la calle peatonal y <b>vamos preguntando en la que veamos sitio</b>. Están las ocho en 650 metros, en este orden. Si no cabemos en ninguna, BIGA y FARINELLI son de pizza al corte y se come de pie sin esperar. <b>Ojo con la numeración:</b> los números de Via Maqueda crecen hacia el norte, así que todas quedan <i>después</i> del cruce, no antes.</p>
+H += `<div class="sub"><h4>15:00 · La comida · Timilia, y las otras siete de Via Maqueda</h4>
+<p class="meta" style="margin:0 0 12px"><b>Reservamos en Timilia a las 15:00.</b> El viernes dan 30% de lluvia y rachas de hasta 56 km/h, y es la única de la calle con sala interior amplia: 5.307 reseñas, Maqueda 221, a 80 metros de los Quattro Canti.<br><b>Las 15:00 no son casualidad.</b> Salimos de la Palatina a las 13:15 y, para llegar a esa hora, Ballarò se pasea en veinte minutos y <b>en San Cataldo no entramos</b>: se ve por fuera. Comiendo a las 15:00 se sale sobre las 16:15, que es lo que hace que los tres oratorios de la tarde quepan antes de que cierren a las 18:00. Media hora más tarde y San Lorenzo se cae.</p>
+<p class="meta" style="margin:0 0 12px"><b>Si al final no se reserva</b>, o si amanece despejado y apetece jugar: desde los Quattro Canti se sube por la calle peatonal <b>preguntando en la que veamos sitio</b>. Están las ocho en 650 metros, en este orden. Si no cabemos en ninguna, BIGA y FARINELLI son de pizza al corte y se come de pie sin esperar. <b>Ojo con la numeración:</b> los números de Via Maqueda crecen hacia el norte, así que todas quedan <i>después</i> del cruce, no antes.</p>
 <div class="altcard"><div class="top"><span><b>Osteria La Tara</b> ★ 4,6 (5.285)<br><span class="meta">Maqueda 204 y 208 · a 120 m de los Quattro Canti · 11:30-00:00<br>Ocupa dos locales, así que <b>de sitio va sobrada para once</b>. Pero es la más cara de la calle y hay varias reseñas de cargos añadidos a la cuenta: una habla de 7 € de «servicio discrecional» no anunciado, aparte del cubierto. <b>Mirad la cuenta antes de pagar.</b></span></span><span class="r">25-35 €</span></div>
 <div class="mini"><a href="${ruta('Osteria La Tara Via Maqueda 204 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+3903515175861">Llamar</a><a href="${map('Osteria La Tara Via Maqueda 204 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
-<div class="altcard"><div class="top"><span><b>Timilia</b> ★ 4,7 (5.282)<br><span class="meta">Maqueda 221 · a 80 m de los Quattro Canti · 11:30-1:00<br><b>La mejor combinación de nota, volumen y precio de toda la calle.</b> Masa napolitana, y tienen la carta entera sin gluten y sin lactosa, que en un grupo de once puede salvar a alguien. Hay reseñas de que atienden en plena hora muerta de la tarde.</span></span><span class="r">barata</span></div>
+<div class="altcard"><div class="top"><span><b>Timilia</b> ★ 4,7 (5.307)<br><span class="meta">Maqueda 221 · a 80 m de los Quattro Canti · 11:30-1:00<br><b>AQUÍ COMEMOS · viernes 11 a las 15:00.</b> La única de la calle con sala interior amplia, y la mejor combinación de nota, volumen y precio. Masa napolitana, y tienen la carta entera sin gluten y sin lactosa, que en un grupo de once puede salvar a alguien. Hay reseñas de que atienden en plena hora muerta de la tarde.</span></span><span class="r">barata</span></div>
 <div class="mini"><a href="${ruta('Timilia Via Maqueda 221 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+393792483597">Llamar</a><a href="${map('Timilia Via Maqueda 221 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 <div class="altcard"><div class="top"><span><b>Mercato Maqueda</b> ★ 4,8 (859)<br><span class="meta">Via Napoli 21 · a 300 m de los Quattro Canti · 12:00-00:00<br>Pizza de horno de leña con el borde moteado, y además vinoteca. La nota más alta de la zona, aunque con muchas menos reseñas. Suele estar lleno con lista de espera.</span></span><span class="r">barata</span></div>
 <div class="mini"><a href="${ruta('Mercato Maqueda Via Napoli 21 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+393296964625">Llamar</a><a href="${map('Mercato Maqueda Via Napoli 21 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
@@ -372,7 +374,7 @@ H += `<div class="sub"><h4>15:15 · El paseo de las pizzerías, subiendo Via Maq
 <div class="mini"><a href="${ruta('BIGA Genio e Farina Via Maqueda Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390917466899">Llamar</a><a href="${map('BIGA Genio e Farina Via Maqueda Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 <div class="altcard"><div class="top"><span><b>Sorelle Mozza</b> ★ 4,7 (1.319)<br><span class="meta">Maqueda 290 · a 385 m de los Quattro Canti · 11:00-1:00<br>Masa esponjosa y muy buen producto, también con opción sin gluten. Las reseñas avisan de dos cosas: es claramente turística y el servicio arranca lento.</span></span><span class="r">20-30 €</span></div>
 <div class="mini"><a href="${ruta('Sorelle Mozza Pizzeria Via Maqueda 290')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390917908032">Llamar</a><a href="${map('Sorelle Mozza Pizzeria Via Maqueda 290')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
-<div class="altcard"><div class="top"><span><b>Pizzeria Sant'Agostino</b> ★ 4,9 (2.099)<br><span class="meta">Via Sant'Agostino 37 · a 440 m de los Quattro Canti · 11:30-00:00<br><b>La que recomienda la hija de Sergio</b>, y la mejor nota de todas. Está a 110 metros de Sorelle Mozza, girando a la izquierda, así que cae en el mismo paseo. Local familiar con sillas en la calle. <b>Cierra los miércoles</b>, pero el viernes abre.</span></span><span class="r">pizza 8 €</span></div>
+<div class="altcard"><div class="top"><span><b>Pizzeria Sant'Agostino</b> ★ 4,9 (2.124)<br><span class="meta">Via Sant'Agostino 37 · a 440 m de los Quattro Canti · 11:30-00:00<br><b>La que recomienda la hija de Sergio</b>, y la mejor nota de todas. Está a 110 metros de Sorelle Mozza, girando a la izquierda, así que cae en el mismo paseo. Local familiar y <b>pequeño</b>, con las sillas en la calle: con once y lloviendo, no es la opción. <b>Cierra los miércoles</b>, pero el viernes abre.</span></span><span class="r">pizza 8 €</span></div>
 <div class="mini"><a href="${ruta('Pizzeria Sant Agostino Via Sant Agostino 37 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+393761507136">Llamar</a><a href="${map('Pizzeria Sant Agostino Via Sant Agostino 37 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 <div class="altcard"><div class="top"><span><b>Osteria Maqueda</b> ★ 4,8 (2.442)<br><span class="meta">Maqueda 345 · a 415 m de los Quattro Canti · 12:00-00:00<br>No es pizzería: cocina siciliana. Nota altísima y precio contenido, pero las reseñas coinciden en que <b>hay que esperar bastante por mesa</b>.</span></span><span class="r">20-30 €</span></div>
 <div class="mini"><a href="${ruta('Osteria Maqueda Via Maqueda 345')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+39091327651">Llamar</a><a href="${map('Osteria Maqueda Via Maqueda 345')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
@@ -380,19 +382,49 @@ H += `<div class="sub"><h4>15:15 · El paseo de las pizzerías, subiendo Via Maq
 <div class="mini"><a href="${ruta('Farinelli Via Maqueda 425 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390917931393">Llamar</a><a href="${map('Farinelli Via Maqueda 425 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 </div>`;
 
-H += stop({time:"16:30",c:"fri",h:"Vucciria y La Kalsa",
-  p:["Bajamos al mercado viejo de la <b>Vucciria</b> y, si queda luz, damos una vuelta por el barrio de <b>La Kalsa</b>: Piazza Marina con los ficus gigantes del Giardino Garibaldi y la iglesia sin techo de Santa Maria dello Spasimo."],
-  meta:"Piazza Caracciolo · ★ 4,2 (2.183) · gratis",
-  acts:[{label:"\u25B6 Ruta",href:ruta("La Vucciria mercato"),solid:true},{label:"Vucciria",href:map("La Vucciria mercato"),solid:true},{label:"Giardino Garibaldi",href:map("Giardino Garibaldi Piazza Marina")}]});
+H += stop({time:"16:25",c:"fri",h:"Oratorio di Santa Cita",
+  p:["<b>La tarde del viernes es corta: a las 16:45 ya es de noche.</b> Así que lo que hay que ver se ve ahora, seguido, y a partir de las seis y media ya se bebe tranquilo sin mirar el reloj.",
+     "Los estucos de Giacomo Serpotta. Paredes blancas enteras cubiertas de figuras, angelitos encaramados y cortinajes esculpidos en yeso, con la batalla de Lepanto en relieve sobre la puerta. Es una sala pequeña y se ve en veinticinco minutos."],
+  meta:"Via Valverde, 3 · viernes hasta las <b>18:00</b> · ★ 4,7 (1.052) · <b>5 € la entrada doble</b>, con el Oratorio del Rosario<br>640 metros desde la comida, 8 minutos subiendo por Via Roma. Salimos de Timilia sobre las 16:15.",
+  note:"La entrada de 5 € vale para los dos oratorios y además da descuento en otras iglesias. <b>Guardad el resguardo.</b>",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Oratorio di Santa Cita Via Valverde Palermo"),solid:true},{label:"Ver en el mapa",href:map("Oratorio di Santa Cita Palermo"),solid:true},{label:"Llamar",href:"tel:+39091332779"}]});
 
-H += stop({time:"18:45",c:"fri",h:"Cervecita previa · Beer & Co",
-  p:["Via Maqueda, 257. Grande, a pie de calle y con terraza, que es lo que necesitamos siendo once de pie. Spritz y cervezas a buen precio, y pinsa y bruschette para picar si alguien va justo hasta la cena.",
-     "<b>Y sobre todo, está al lado del restaurante:</b> acabas la cerveza, cruzas y te sientas a cenar."],
-  meta:"Via Maqueda, 257 · abierto 11:00-00:00 · ★ 4,4 (390) · cerveza o spritz 4-7 €, pinsa para compartir 8-12 €<br><b>240 metros de I Pastari, 3 minutos andando.</b> Desde la Vucciria, donde estaremos por la tarde, son 700 m y 9 minutos.",
-  note:"<b>Si lo encontramos petado</b>, High Hops (Via Giuseppe Patania 34, ★ 4,9) tiene la mejor cerveza artesana de la zona y está a 6 minutos del restaurante. Es más pequeño, así que con once puede ir justo.",
-  acts:[{label:"\u25B6 Ruta",href:ruta("Beer and Co Via Maqueda 257"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Beer and Co Via Maqueda 257"),solid:true},
-        {label:"Llamar",href:"tel:+390917288556"},
-        {label:"High Hops",href:map("High Hops Via Giuseppe Patania")}]});
+H += stop({time:"16:55",c:"fri",h:"Oratorio del Rosario in San Domenico",
+  p:["A 185 metros del anterior, dos minutos. Más Serpotta, y aquí la pieza gorda es el retablo del altar: una <i>Virgen del Rosario</i> de Van Dyck, pintada en Génova porque el pintor huyó de Palermo en plena peste."],
+  meta:"Via Bambinai, 2 · viernes hasta las <b>18:00</b> · ★ 4,6 · <b>incluido en los 5 €</b>",
+  warn:"<b>La Chiesa di San Domenico, la de al lado, solo abre de 9:00 a 13:00</b>, así que por la tarde está cerrada. Es la que tiene la tumba de Falcone. Quien quiera verla, tendría que ir por la mañana.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Oratorio del Rosario in San Domenico Via Bambinai Palermo"),solid:true},{label:"Ver en el mapa",href:map("Oratorio del Rosario in San Domenico Palermo"),solid:true}]});
+
+H += stop({time:"17:20",c:"fri",h:"Oratorio di San Lorenzo",
+  p:["El tercero de los oratorios, ya entrando en La Kalsa, y para mucha gente el mejor de los tres. Serpotta otra vez, trabajando aquí durante veinte años.",
+     "Sobre el altar hay una <b>copia de la <i>Natividad</i> de Caravaggio</b>. El original lo robaron en 1969 y <b>no ha aparecido nunca</b>: es el cuadro robado más buscado del mundo y hay versiones de que acabó en manos de la mafia. La copia se hizo con tecnología de escaneado en 2015."],
+  meta:"Via Immacolatella, 5 · <b>cierra a las 18:00</b> · ★ 4,6 (623) · 433 m del anterior, 5 minutos",
+  warn:"<b>Llegamos con cuarenta minutos de margen antes del cierre.</b> Comiendo a las 15:00 salís sobre las 16:15 y los tres caben sin correr. Si la comida se ha alargado, este es el que se cae: los otros dos cierran a la misma hora pero están antes en el camino.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Oratorio di San Lorenzo Via Immacolatella Palermo"),solid:true},{label:"Ver en el mapa",href:map("Oratorio di San Lorenzo Palermo"),solid:true},{label:"Llamar",href:"tel:+390916118168"}]});
+
+H += stop({time:"17:50",c:"fri",h:"Piazza Marina · los ficus y el Steri",
+  p:["Cuatro minutos más al este y se abre la plaza grande de La Kalsa. Dentro está el <b>Giardino Garibaldi</b>, con los ficus macrophylla más bestias de Europa: más de cien años, troncos imposibles y raíces aéreas colgando como cortinas. De noche están iluminados por abajo y es cuando mejor se ven.",
+     "Al fondo, el <b>Palazzo Chiaramonte-Steri</b> iluminado. Fue sede de la Inquisición española y en sus celdas se conservan los dibujos y las frases que los presos escribieron en las paredes."],
+  meta:"Piazza Marina · jardín gratis, abierto hasta las <b>20:00</b> · ★ 4,5 (5.996)<br>Steri: Piazza Marina 60 · hasta las 19:00 · ★ 4,6 (1.248)",
+  note:"<b>Entrar en el Steri no cabe hoy:</b> la visita es guiada y dura una hora larga, y cierran a las 19:00. Lo vemos por fuera. Quien se quede hasta el domingo y le interese la parte de la Inquisición, que lo reserve para entonces.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Giardino Garibaldi Piazza Marina Palermo"),solid:true},{label:"Los ficus",href:map("Giardino Garibaldi Piazza Marina Palermo"),solid:true},{label:"Palazzo Steri",href:map("Palazzo Chiaramonte Steri Palermo")}]});
+
+H += stop({time:"18:35",c:"fri",h:"Vucciria",
+  p:["Y ahora sí, de vuelta al oeste, 560 metros y siete minutos, al mercado viejo. <b>A esta hora es cuando la Vucciria tiene sentido:</b> de día es un mercado a medio gas y de noche se llena de gente bebiendo en la calle, con las parrillas de <i>stigghiola</i> humeando en las esquinas y la plaza entera de pie.",
+     "No hace falta moverse de aquí hasta la hora de cenar: el restaurante está a 110 metros."],
+  meta:"Piazza Viceré Caracciolo · ★ 4,2 (2.183) · gratis, se paga lo que se beba",
+  note:"<b>Lo que queda fuera de la tarde:</b> Santa Maria dello Spasimo, la iglesia sin techo, <b>solo abre sábados y domingos</b>, así que este viaje no la pilla. Y la Chiesa di San Domenico, de mañanas.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("La Vucciria mercato"),solid:true},{label:"Ver en el mapa",href:map("La Vucciria mercato"),solid:true}]});
+
+H += stop({time:"19:40",c:"fri",h:"Cervecita previa \u00b7 Ai Bagnoli",
+  p:["<b>Est\u00e1 en la propia Piazza Caracciolo</b>, donde ya llevamos un rato. No hay que moverse: nos sentamos en las mesas de la plaza, pedimos cervezas y spritz y esperamos la hora de cenar.",
+     "<b>Y el restaurante est\u00e1 a 110 metros.</b> Acabas la cerveza, bajas Via Roma y te sientas a cenar. Tienen tabla de embutidos y quesos si alguien va justo hasta la cena."],
+  meta:"Piazza Vicer\u00e8 Caracciolo, 11 \u00b7 viernes de 17:00 a 1:00 \u00b7 \u2605 4,6 (689) \u00b7 cerveza o spritz 4-7 \u20ac, tabla para compartir 12-16 \u20ac<br><b>110 metros de I Pastari, 2 minutos andando.</b> Cero desv\u00edo: es la misma plaza donde estamos desde las 18:35.",
+  warn:"<b>Esto corrige el plan anterior.</b> La previa era Beer &amp; Co, en Via Maqueda 257, pero <b>ha cerrado</b>: Google ya lo marca como cerrado permanentemente. Adem\u00e1s obligaba a bajar 400 metros por Maqueda y volver a subir para cenar.",
+  note:"<b>Si quer\u00e9is cerveza artesana de verdad</b>, Birreria Fusto (Via Maqueda 241, \u2605 4,9 con 297 rese\u00f1as, abre a las 16:30) est\u00e1 a 4 minutos. Catorce spritz distintos a 4 \u20ac y las mejores rese\u00f1as de la zona. El pero es que s\u00ed obliga al rodeo por Maqueda.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Ai Bagnoli Piazza Vicere Caracciolo 11"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Ai Bagnoli Piazza Vicere Caracciolo Palermo"),solid:true},
+        {label:"Llamar",href:"tel:+393911411292"},
+        {label:"Birreria Fusto",href:map("Birreria Fusto Via Maqueda 241 Palermo")}]});
 
 H += stop({time:"20:30",c:"fri",chip:"Reservado",h:"La cena de los once · I Pastari",
   p:["<b>Confirmado por Simone Domino, fundador del restaurante:</b> mesa para 11 personas el viernes 11 a las 20:30. <b>No piden señal</b>, pero sí que avisemos cuanto antes si cambia el número de comensales.",
@@ -463,7 +495,7 @@ H += stop({time:"09:40",c:"sat",chip:"Entrada comprada",h:"Teatro Massimo — vi
   p:["<b>Entrada cerrada: sábado 12 a las 9:40</b>, la primera visita del día. Acaba a las 10:10.",
      "El teatro de ópera más grande de Italia y el tercero de Europa. Se ve la sala grande, el salón del palco real, la sala pompeyana, la sala de los escudos y el foyer. Aquí se rodó la escena final de <i>El Padrino III</i>, así que las escaleras de la entrada son parada obligatoria."],
   meta:"Piazza Verdi · ★ 4,7 (56.778) · <b>14 € el entero y 7 € los menores de 26</b> · la visita dura 30 min<br>A 5 minutos del Politeama y otros 5 del Mercato del Capo.",
-  warn:"<b>La hora es fija, no es una ventana.</b> Si se pierde, la siguiente es a las 10:30 y entonces el Museo Salinas se cae del día, porque cierra a las 13:00. Llegad a las 9:30 con la entrada en el móvil.",
+  warn:"<b>La hora es fija, no es una ventana.</b> Si se pierde, la siguiente es a las 10:30 y el día entero se desplaza una hora: Toni y Jaime se quedarían sin Salinas antes del taxi. Llegad a las 9:30 con la entrada en el móvil.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Teatro Massimo"),solid:true},{label:"teatromassimo.it",href:"https://www.teatromassimo.it/"},
         {label:"Mapa",href:map("Teatro Massimo")},{label:"Llamar",href:"tel:+390916053580"}]});
 
@@ -495,8 +527,9 @@ H += stop({time:"12:45",c:"sat",h:"Chiesa di Sant'Ignazio all'Olivella",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa di Sant'Ignazio all'Olivella"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Chiesa di Sant'Ignazio all'Olivella"),solid:true}]});
 
 H += stop({c:"sat",h:"Museo Archeologico Salinas",
-  p:["En la misma plaza. Las metopas de los templos de Selinunte. Todo en una planta, se ve en 45 minutos sin agobio."],
-  meta:"Piazza Olivella, 1 · sábado 9:00-19:00 · ★ 4,5 (3.811) · <b>6-8 €</b>, menores de 25: 4 €",
+  p:["En la misma plaza. Las metopas de los templos de Selinunte, que son lo que hay que ver, están en la planta baja. Se ve en 45 minutos sin agobio."],
+  meta:"Piazza Olivella, 1 · <b>sábado de 9:00 a 19:00</b> · ★ 4,5 (3.811) · <b>6-8 €</b>, menores de 25: 4 €",
+  warn:"<b>Dos correcciones sobre lo que teníamos.</b> No cierra a las 13:00: el sábado abre hasta las 19:00, así que no hay prisa ninguna. Pero <b>las plantas superiores están cerradas por obras</b> y el precio no baja: solo se visita la baja. Decidid con eso en la mano.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Museo Archeologico Salinas"),solid:true},{label:"Llamar",href:"tel:+390916116807",solid:true},{label:"Enlace",href:"https://www.regione.sicilia.it/beni-culturali/museosalinas/"},{label:"Mapa",href:map("Museo Archeologico Salinas")}]});
 
 H += stop({c:"sat",h:"Catacumbas de los Capuchinos",
@@ -596,9 +629,9 @@ H += `<section class="day" id="copas">
 <p style="font-size:13.5px;margin:8px 0 0">La mejor selección de artesana de la zona, y además tienen cocina: hamburguesas y tabla de embutidos sicilianos. Pequeño, así que con once vais justos.</p>
 <div class="mini"><a href="${ruta('High Hops Via Giuseppe Patania')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390916613738">Llamar</a><a href="${map('High Hops Via Giuseppe Patania')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 
-<div class="altcard"><div class="top"><span><b>Beer &amp; Co</b> ★ 4,4 (390)<br><span class="meta">Via Maqueda, 257 · <b>950 m, 12 min</b> · hasta <b>medianoche</b></span></span><span class="r">Caña<br>4-7 €</span></div>
-<p style="font-size:13.5px;margin:8px 0 0">Donde tomamos la previa del viernes. Grande, a pie de calle y barato. Pinsa y bruschette para picar.</p>
-<div class="mini"><a href="${ruta('Beer and Co Via Maqueda 257')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390917288556">Llamar</a><a href="${map('Beer and Co Via Maqueda 257')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
+<div class="altcard"><div class="top"><span><b>Ai Bagnoli</b> ★ 4,6 (689)<br><span class="meta">Piazza Vicerè Caracciolo, 11 · <b>750 m, 10 min</b> · viernes hasta la <b>1:00</b></span></span><span class="r">Caña<br>4-7 €</span></div>
+<p style="font-size:13.5px;margin:8px 0 0">Donde tomamos la previa del viernes, en la misma plaza de la Vucciria. Mesas fuera y a 110 m de la cena. Sustituye a Beer &amp; Co, que <b>ha cerrado</b>.</p>
+<div class="mini"><a href="${ruta('Ai Bagnoli Piazza Vicere Caracciolo 11')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+393911411292">Llamar</a><a href="${map('Ai Bagnoli Piazza Vicere Caracciolo Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 
 <div class="altcard"><div class="top"><span><b>Beering</b> ★ 4,9 (109)<br><span class="meta">Piazza Sant'Onofrio, 11 · <b>850 m, 11 min</b> · hasta <b>medianoche</b>, domingo cerrado</span></span><span class="r">Pinta<br>5-7 €</span></div>
 <p style="font-size:13.5px;margin:8px 0 0">Cerveza de barril inglesa, sidras y clientela local. Escondido en una plazoleta empedrada a un paso de Via Maqueda.</p>
@@ -697,7 +730,7 @@ H += `<section class="day" id="presupuesto">
 <tr><td>Jueves · copa</td><td class="r">8 €</td><td class="r">14 €</td></tr>
 <tr><td>Viernes · desayuno</td><td class="r" colspan="2">incluido</td></tr>
 <tr><td>Viernes · comida en Via Maqueda</td><td class="r">10 €</td><td class="r">15 €</td></tr>
-<tr><td>Viernes · cervecita</td><td class="r">8 €</td><td class="r">16 €</td></tr>
+<tr><td>Viernes · cervecita en la Vucciria</td><td class="r">8 €</td><td class="r">16 €</td></tr>
 <tr><td>Viernes · <b>cena</b> <span class="meta">(menú 14,90 / carta)</span></td><td class="r">17 €</td><td class="r">30 €</td></tr>
 <tr><td>Sábado · desayuno</td><td class="r" colspan="2">incluido</td></tr>
 <tr><td>Sábado · comida</td><td class="r">8 €</td><td class="r">28 €</td></tr>
@@ -709,12 +742,12 @@ H += `<section class="day" id="presupuesto">
 <tr><th>Entradas</th><th class="r">Ajust.</th><th class="r">Holg.</th></tr>
 <tr><td>Catedral (nave / combinada)</td><td class="r">0 €</td><td class="r">15 €</td></tr>
 <tr><td><b>Cappella Palatina</b></td><td class="r">20 €</td><td class="r">20 €</td></tr>
-<tr><td>Martorana + San Cataldo</td><td class="r">0 €</td><td class="r">5,50 €</td></tr>
+<tr><td>La Martorana <span class="meta">(San Cataldo, por fuera)</span></td><td class="r">0 €</td><td class="r">2,50 €</td></tr>
 <tr><td><b>Teatro Massimo</b></td><td class="r">14 €</td><td class="r">14 €</td></tr>
 <tr><td>Immacolata Concezione</td><td class="r">2,50 €</td><td class="r">2,50 €</td></tr>
 <tr><td>Museo Salinas</td><td class="r">0 €</td><td class="r">8 €</td></tr>
 <tr><td>Catacumbas</td><td class="r">0 €</td><td class="r">5 €</td></tr>
-<tr><td><b>Subtotal</b></td><td class="r"><b>36,50 €</b></td><td class="r"><b>70 €</b></td></tr>
+<tr><td><b>Subtotal</b></td><td class="r"><b>36,50 €</b></td><td class="r"><b>67 €</b></td></tr>
 </table>
 
 <table style="margin-top:18px">
@@ -724,7 +757,7 @@ H += `<section class="day" id="presupuesto">
 <tr><td><b>Subtotal</b></td><td class="r"><b>10 €</b></td><td class="r"><b>37 €</b></td></tr>
 </table>
 
-<table style="margin-top:20px"><tr class="tot"><td>TOTAL</td><td class="r">≈155 €</td><td class="r">≈305 €</td></tr></table>
+<table style="margin-top:20px"><tr class="tot"><td>TOTAL</td><td class="r">≈155 €</td><td class="r">≈302 €</td></tr></table>
 
 <div class="sub" style="margin-top:16px"><h4>Para llevar encima: 200-220 €</h4>
 <p style="margin:0 0 8px;font-size:14px">Es el punto medio y da margen de sobra.</p>
