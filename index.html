@@ -309,36 +309,37 @@ H += `</section>`;
 /* ================= VIERNES ================= */
 H += `<section class="day" id="vie">
 <div class="dayhead fri"><div class="n">11</div><div><h2>Viernes</h2>
-<p>Desayunamos en el hotel y salimos a las 09:00 · 6-7 km en total, sin cuestas</p></div></div>`;
+<p>Desayunamos en el hotel y salimos a las 09:15 · 6-7 km en total, sin cuestas</p></div></div>`;
 
-H += stop({time:"09:15",c:"fri",h:"Catedral de Palermo",
+H += stop({time:"09:31",c:"fri",h:"Catedral de Palermo",
   p:["Bajamos por Via Maqueda y pasamos por delante del Teatro Massimo, que lo visitamos el sábado. La catedral por dentro es gratis, pero lo que merece pagar son <b>los tejados</b>: se sube por una escalera estrecha y se recorre la parte alta con toda la ciudad a los pies."],
   meta:"Via Vittorio Emanuele, 490 · 7:00-19:00 · ★ 4,7 (51.577) · 45-60 min<br><b>Nave gratis</b> · Tejados <b>7 €</b> · Combinada con cripta, tesoro y tumbas reales <b>~15 €</b> · descuento desde 65 años",
   acts:[{label:"\u25B6 Ruta",href:ruta("Cattedrale di Palermo"),solid:true},{label:"Entradas y horarios",href:"https://www.cattedrale.palermo.it/",solid:true},
         {label:"Mapa",href:map("Cattedrale di Palermo")},{label:"Llamar",href:"tel:+39091334373"}]});
 
-H += stop({time:"10:40",c:"fri",h:"Palazzo dei Normanni y Cappella Palatina",
-  p:["Una capilla normanda con mosaicos bizantinos sobre fondo de oro y techo de mocárabes árabes. Tres culturas metidas en veinte metros cuadrados."],
-  meta:"Piazza del Parlamento, 1 · 8:30-16:30, último acceso 15:45 · ★ 4,7 (12.299) · 75-90 min · <b>~19-20 €</b> de viernes a lunes, con Apartamentos Reales",
-  warn:"<b>Dos cosas.</b> Compramos las entradas online con antelación: las colas son largas y siendo once la espera se multiplica. Y los Apartamentos Reales solo abren de viernes a lunes, así que caemos justo en el día bueno. Hay reseñas recientes que mencionan obras de restauración que tapan parte de los mosaicos y no lo avisan al comprar.",
-  acts:[{label:"\u25B6 Ruta",href:ruta("Palazzo dei Normanni"),solid:true},{label:"Comprar entradas",href:"https://www.federicosecondo.org/",solid:true},
+H += stop({time:"11:30",c:"fri",chip:"Entrada comprada",h:"Palazzo dei Normanni y Cappella Palatina",
+  p:["<b>Entrada cerrada: viernes 11 a las 11:30</b>, con los Apartamentos Reales y los jardines incluidos.",
+     "Una capilla normanda con mosaicos bizantinos sobre fondo de oro y techo de mocárabes árabes. Tres culturas metidas en veinte metros cuadrados."],
+  meta:"Piazza del Parlamento, 1 · 8:30-16:30 · ★ 4,7 (12.299) · <b>calculamos hora y tres cuartos, hasta las 13:15</b><br>Los Apartamentos Reales solo abren de viernes a lunes: caemos en el día bueno.",
+  warn:"<b>Llegad diez minutos antes y con la entrada en el móvil.</b> Hay reseñas recientes que mencionan obras de restauración que tapan parte de los mosaicos y no lo avisan al comprar.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Palazzo dei Normanni"),solid:true},{label:"federicosecondo.org",href:"https://www.federicosecondo.org/"},
         {label:"Mapa",href:map("Palazzo dei Normanni")}]});
 
-H += stop({time:"12:30",c:"fri",h:"Mercato Ballarò, de paseo",
+H += stop({time:"13:30",c:"fri",h:"Mercato Ballarò, de paseo",
   p:["El mercado más grande y caótico de Palermo, en pleno barrio de Albergheria. Lo recorremos, lo vemos y lo olemos, pero <b>aquí no nos sentamos a comer</b>: la hija de Sergio, que vive en Palermo, lo desaconseja, y las reseñas le dan la razón.",
      "Media hora de paseo y seguimos subiendo. Si alguien no aguanta hasta la pizzería, un bocado de pie en un puesto con el precio a la vista no tiene ningún riesgo."],
   warn:"<b>El problema de Ballarò no es la comida, son las mesas.</b> Hay reseñas de facturas de 75 € por diez ostras, dos platos de sardinas y un calamar, y de 30-50 € por cuatro platitos. Si alguien pica algo, que pregunte el precio ANTES de pedir y que sea en un puesto, no sentado. Y efectivo: casi nadie acepta tarjeta.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Mercato Ballaro"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Mercato Ballaro"),solid:true}]});
 
 
-H += stop({time:"13:05",c:"fri",h:"Casa Professa · el barroco más bestia",
+H += stop({time:"14:00",c:"fri",h:"Casa Professa · el barroco más bestia",
   p:["La Chiesa del Gesù, a 250 metros de los Quattro Canti. Por fuera es una fachada sobria que se pasa de largo sin mirarla; por dentro no queda un centímetro sin mármol policromado, escultura o fresco. Tardaron 140 años en terminarla.",
      "<b>Un 4,8 con 6.115 opiniones</b>, que para una iglesia que no sale en las portadas de las guías dice bastante. Varias reseñas la ponen por encima de la Catedral."],
   meta:"Piazza Casa Professa, 21 · de 9:30 a 18:30, <b>domingo cerrado</b> · ★ 4,8 (6.115)<br><b>2 € solo la iglesia · 5 € con el museo de la Compañía de Jesús, el oratorio, la sacristía y la cripta</b>",
   note:"Es la recomendación de visita de la hija de Sergio, y cae de camino: <b>a 5 minutos de Ballarò y a 4 de los Quattro Canti</b>, justo en la línea que subimos.",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa del Gesu Casa Professa Palermo"),solid:true},{label:"Ver en el mapa",href:map("Chiesa del Gesu Casa Professa Palermo"),solid:true}]});
 
-H += stop({time:"13:40",c:"fri",h:"El corazón barroco",
+H += stop({time:"14:35",c:"fri",h:"El corazón barroco",
   p:["Desde Casa Professa subimos al cruce que parte Palermo en cuatro. Las cuatro paradas están en <b>un radio de 150 metros</b>: es media hora larga en la que vemos el centro monumental casi sin andar, y no cuesta prácticamente nada."],
   meta:`<b>Quattro Canti</b> — el cruce barroco de Via Maqueda con Via Vittorio Emanuele: cuatro fachadas curvas idénticas con fuentes, reyes y las patronas de la ciudad. Lo llaman "el teatro del sol" porque la luz va iluminando una esquina distinta a lo largo del día. <b>Gratis</b>`,
   acts:[{label:"\u25B6 Ruta",href:ruta("Quattro Canti"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Quattro Canti"),solid:true}]});
@@ -359,7 +360,7 @@ H += stop({c:"fri",h:"San Cataldo",
   acts:[{label:"\u25B6 Ruta",href:ruta("Chiesa di San Cataldo Palermo"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Chiesa di San Cataldo Palermo"),solid:true}]});
 
 
-H += `<div class="sub"><h4>14:30 · El paseo de las pizzerías, subiendo Via Maqueda</h4>
+H += `<div class="sub"><h4>15:15 · El paseo de las pizzerías, subiendo Via Maqueda</h4>
 <p class="meta" style="margin:0 0 12px">Desde los Quattro Canti subimos por la calle peatonal y <b>vamos preguntando en la que veamos sitio</b>. Están las ocho en 650 metros, en este orden. Si no cabemos en ninguna, BIGA y FARINELLI son de pizza al corte y se come de pie sin esperar. <b>Ojo con la numeración:</b> los números de Via Maqueda crecen hacia el norte, así que todas quedan <i>después</i> del cruce, no antes.</p>
 <div class="altcard"><div class="top"><span><b>Osteria La Tara</b> ★ 4,6 (5.285)<br><span class="meta">Maqueda 204 y 208 · a 120 m de los Quattro Canti · 11:30-00:00<br>Ocupa dos locales, así que <b>de sitio va sobrada para once</b>. Pero es la más cara de la calle y hay varias reseñas de cargos añadidos a la cuenta: una habla de 7 € de «servicio discrecional» no anunciado, aparte del cubierto. <b>Mirad la cuenta antes de pagar.</b></span></span><span class="r">25-35 €</span></div>
 <div class="mini"><a href="${ruta('Osteria La Tara Via Maqueda 204 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+3903515175861">Llamar</a><a href="${map('Osteria La Tara Via Maqueda 204 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
@@ -379,7 +380,7 @@ H += `<div class="sub"><h4>14:30 · El paseo de las pizzerías, subiendo Via Maq
 <div class="mini"><a href="${ruta('Farinelli Via Maqueda 425 Palermo')}" target="_blank" rel="noopener" class="solid">Ruta</a><a href="tel:+390917931393">Llamar</a><a href="${map('Farinelli Via Maqueda 425 Palermo')}" target="_blank" rel="noopener" class="solid">Enlace</a></div></div>
 </div>`;
 
-H += stop({time:"15:50",c:"fri",h:"Vucciria y La Kalsa",
+H += stop({time:"16:30",c:"fri",h:"Vucciria y La Kalsa",
   p:["Bajamos al mercado viejo de la <b>Vucciria</b> y, si queda luz, damos una vuelta por el barrio de <b>La Kalsa</b>: Piazza Marina con los ficus gigantes del Giardino Garibaldi y la iglesia sin techo de Santa Maria dello Spasimo."],
   meta:"Piazza Caracciolo · ★ 4,2 (2.183) · gratis",
   acts:[{label:"\u25B6 Ruta",href:ruta("La Vucciria mercato"),solid:true},{label:"Vucciria",href:map("La Vucciria mercato"),solid:true},{label:"Giardino Garibaldi",href:map("Giardino Garibaldi Piazza Marina")}]});
@@ -458,11 +459,12 @@ H += stop({time:"09:00",c:"sat",h:"Teatro Politeama Garibaldi",
   meta:"Piazza Ruggero Settimo · 4 min andando · <b>gratis</b> · ★ 4,6 (12.825)",
   acts:[{label:"\u25B6 Ruta",href:ruta("Teatro Politeama Garibaldi"),solid:true},{label:"Ver en el mapa",solid:false,href:map("Teatro Politeama Garibaldi"),solid:true}]});
 
-H += stop({time:"09:30",c:"sat",h:"Teatro Massimo — visita guiada",
-  p:["El teatro de ópera más grande de Italia y el tercero de Europa. Se ve la sala, los palcos, el palco real y la sala del eco. Aquí se rodó la escena final de <i>El Padrino III</i>, así que las escaleras de la entrada son parada obligatoria."],
-  meta:"Piazza Verdi · visitas 9:30-15:30 todos los días · ★ 4,7 (56.778) · <b>~14 €</b> · 30-40 min",
-  warn:"<b>Reservo online.</b> Sin entrada podemos quedarnos fuera y no hay margen para esperar.",
-  acts:[{label:"\u25B6 Ruta",href:ruta("Teatro Massimo"),solid:true},{label:"Comprar entradas",href:"https://www.teatromassimo.it/",solid:true},
+H += stop({time:"09:40",c:"sat",chip:"Entrada comprada",h:"Teatro Massimo — visita guiada",
+  p:["<b>Entrada cerrada: sábado 12 a las 9:40</b>, la primera visita del día. Acaba a las 10:10.",
+     "El teatro de ópera más grande de Italia y el tercero de Europa. Se ve la sala grande, el salón del palco real, la sala pompeyana, la sala de los escudos y el foyer. Aquí se rodó la escena final de <i>El Padrino III</i>, así que las escaleras de la entrada son parada obligatoria."],
+  meta:"Piazza Verdi · ★ 4,7 (56.778) · <b>14 € el entero y 7 € los menores de 26</b> · la visita dura 30 min<br>A 5 minutos del Politeama y otros 5 del Mercato del Capo.",
+  warn:"<b>La hora es fija, no es una ventana.</b> Si se pierde, la siguiente es a las 10:30 y entonces el Museo Salinas se cae del día, porque cierra a las 13:00. Llegad a las 9:30 con la entrada en el móvil.",
+  acts:[{label:"\u25B6 Ruta",href:ruta("Teatro Massimo"),solid:true},{label:"teatromassimo.it",href:"https://www.teatromassimo.it/"},
         {label:"Mapa",href:map("Teatro Massimo")},{label:"Llamar",href:"tel:+390916053580"}]});
 
 H += stop({time:"10:30",c:"sat",h:"Mercato del Capo",
@@ -659,8 +661,8 @@ H += `<section class="day" id="practico">
 
 <div class="sub"><h4>Lo que hay que reservar</h4>
 <div class="chk"><span>✅</span><span>Cena del viernes en <b>I Pastari</b> — <i>confirmada, sin señal</i></span></div>
-<div class="chk"><span>☐</span><span>Entradas <b>Cappella Palatina</b> — <i>online, con antelación</i></span></div>
-<div class="chk"><span>☐</span><span>Entradas <b>Teatro Massimo</b> — <i>online, con antelación</i></span></div>
+<div class="chk"><span>✅</span><span>Entradas <b>Cappella Palatina</b> — <i>compradas — viernes 11 a las 11:30</i></span></div>
+<div class="chk"><span>✅</span><span>Entradas <b>Teatro Massimo</b> — <i>compradas — sábado 12 a las 9:40</i></span></div>
 <div class="chk"><span>✅</span><span><b>Minibús</b> ida y vuelta — <i>reservado por Raúl vía Booking</i></span></div>
 <div class="chk"><span>✅</span><span>Cena del sábado en <b>Osteria Nonna Dora</b> — <i>confirmada, sábado 12 a las 20:30</i></span></div>
 <div class="chk"><span>☐</span><span>Descargaos <b>Uber</b> o <b>FREE NOW</b> antes de salir — <i>cada uno</i></span></div>
